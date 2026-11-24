@@ -1,0 +1,9 @@
+Taruh 11 foto di folder ini dengan nama PERSIS (huruf kecil, .jpg):
+rumah-gadang.jpg  baju-bodo.jpg  tari-saman.jpg  rendang.jpg  suku-dayak.jpg  batik.jpg
+tongkonan.jpg  angklung.jpg  suku-asmat.jpg  papeda.jpg  rumah-betang.jpg
+Saran: foto landscape, lebar ~800 px, ukuran <150 KB agar cepat dibuka.
+Sumber foto gratis (cek lisensi, cantumkan kreditnya): commons.wikimedia.org, unsplash.com, pexels.com
+Kata kunci: "Rumah Gadang Minangkabau", "Baju Bodo Bugis", "Tari Saman Aceh", "Rendang daging",
+"Suku Dayak Kalimantan", "Batik tulis canting", "Tongkonan Toraja", "Angklung bambu",
+"Asmat wood carving", "Papeda ikan kuah kuning", "Rumah Betang Dayak"
+Jika foto belum ada, halaman otomatis menampilkan ikon emoji (tidak error).
